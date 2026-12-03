@@ -1,9 +1,9 @@
 {
   "echecs": {
-    "LG.fr G5 65\"": 84
+    "LG.fr G5 65\"": 85,
+    "LG.fr G6 65\"": 1
   },
   "offresSignalees": {
-    "Dealabs:3467894": 1800.62,
     "LG:https://www.lg.com/fr/tv-barres-de-son/oled-evo/lg-oled65g64lw/": 1999,
     "LG:https://www.lg.com/fr/tv-barres-de-son/oled-evo/oled65g66ls/": 1999
   }
